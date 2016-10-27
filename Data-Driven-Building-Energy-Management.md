@@ -1,4 +1,4 @@
-Welcome to the Fall 16: 12-752 Data Driven Building Energy Management wiki!
+### Welcome to the Fall 16: 12-752 Data Driven Building Energy Management wiki!
 
 Here is where we will manage the public-facing side of the course, while the private-facing side will remain hosted on Blackboard through Carnegie Mellon University.
 

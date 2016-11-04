@@ -4,7 +4,11 @@ Here is where we will manage the public-facing side of the course, while the pri
 
 Check back here to see updates as the course progresses.
 
-### Useful References
+### Supplemental Material for Papers
+
+* #### [Paper \#1](Paper-1)
+
+### General References
 
 Some references that will be **very** helpful to ensure you understand basic Python and Git:
 

@@ -6,7 +6,7 @@ Check back here to see updates as the course progresses.
 
 ### Supplemental Material for Papers
 
-* #### [Paper \#1](Paper-1)
+* *[Paper \#1](Paper-1)*
 
 ### General References
 

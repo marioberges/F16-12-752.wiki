@@ -13,6 +13,7 @@
 #### Python Tools
 
 * [10 minutes to Pandas](https://pandas-docs.github.io/pandas-docs-travis/10min.html#grouping)
+* [Scikit-learn: Trees](http://scikit-learn.org/stable/modules/tree.html)
 * [Pandas from an SQL perspective](http://www.gregreda.com/2013/10/26/intro-to-pandas-data-structures/)
 * [Indexing and Selecting Data in Pandas](http://pandas.pydata.org/pandas-docs/stable/indexing.html)
 * [Comparing Pandas and dplyr (from R)](https://nbviewer.jupyter.org/gist/TomAugspurger/6e052140eaa5fdb6e8c0)

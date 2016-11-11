@@ -9,3 +9,10 @@
 
 * [Video of presentation at BuildSys 2015](https://www.youtube.com/watch?v=X2XFGqDhki8).
 * [Sometimes, Money Does Grow On Trees: Data-Driven Demand Response with DR-Advisor](http://repository.upenn.edu/cgi/viewcontent.cgi?article=1100&context=mlab_papers) 
+
+#### Python Tools
+
+* [10 minutes to Pandas](https://pandas-docs.github.io/pandas-docs-travis/10min.html#grouping)
+* [Pandas from an SQL perspective](http://www.gregreda.com/2013/10/26/intro-to-pandas-data-structures/)
+* [Indexing and Selecting Data in Pandas](http://pandas.pydata.org/pandas-docs/stable/indexing.html)
+* [Comparing Pandas and dplyr (from R)](https://nbviewer.jupyter.org/gist/TomAugspurger/6e052140eaa5fdb6e8c0)

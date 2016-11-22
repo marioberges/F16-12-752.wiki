@@ -20,6 +20,7 @@ Some references that will be **very** helpful to ensure you understand basic Pyt
     * How does it work?
         * [Visual, interactive explanation](http://www.wei-wang.com/ExplainGitWithD3/#): this is really valuable if you want to wrap your head around the basic of what is happening under the hood.
         * [Git from the inside out](https://codewords.recurse.com/issues/two/git-from-the-inside-out): an in-depth discussion of how things really work under the hood.
+
 2. Python References
     * Why Python and how is it useful for for Scientific Computing?
         * First, a quick intro to [Python for Scientific Computing](http://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/blob/master/Lecture-0-Scientific-Computing-with-Python.ipynb)

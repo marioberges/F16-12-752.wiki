@@ -3,6 +3,7 @@
 #### Exploratory Data Analysis
 
 * [Chapter 3](http://www.stat.cmu.edu/%7Ehseltman/309/Book/chapter4.pdf) from Experimental Design and Analysis, by Howar J. Seltman (a CMU Stats professor).
+* [Pandas Visualization](http://pandas.pydata.org/pandas-docs/stable/visualization.html), the section of the Pandas documentation dedicated to the visualization tools.
 
 #### k-Means Clustering
 
